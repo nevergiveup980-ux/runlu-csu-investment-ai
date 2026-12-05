@@ -2,26 +2,26 @@
   "symbol": "CSU.TO",
   "version": "1.8",
   "source": "Public daily technical data plus best-effort delayed/indicative intraday chart data",
-  "updatedAt": "2026-12-04T19:11:08.802Z",
+  "updatedAt": "2026-12-05T02:29:04.410Z",
   "asOf": "2026-12-04",
   "dataStatus": {
     "quoteMode": "Intraday delayed/indicative",
     "quoteSource": "Yahoo public 5-minute chart feed",
-    "priceAsOf": "2026-12-04T19:07:16.000Z",
+    "priceAsOf": "2026-12-04T21:00:00.000Z",
     "refreshCadence": "Every 2 hours on weekdays",
     "staleAfterMinutes": 190,
     "hourlyChartAvailable": true
   },
   "indicators": {
-    "price": 3137.3349609375,
-    "dailyClose": 3137.3349609375,
-    "sma20": 3243.5172729492188,
-    "sma50": 3208.028310546875,
-    "sma100": 3084.4689526367188,
-    "sma200": 2863.733427734375,
-    "rsi14": 44.156724534809555,
-    "macd": -37.18540453480273,
-    "macdSignal": -26.87682983817052,
+    "price": 3128.239990234375,
+    "dailyClose": 3128.239990234375,
+    "sma20": 3243.0625244140624,
+    "sma50": 3207.8464111328126,
+    "sma100": 3084.3780029296877,
+    "sma200": 2863.6879528808595,
+    "rsi14": 43.6017344231567,
+    "macd": -37.910929263257,
+    "macdSignal": -27.021934783861376,
     "support20": 2988.050048828125,
     "resistance20": 3565
   },
@@ -40,7 +40,7 @@
       "Latest price lane: Intraday delayed/indicative",
       "Technical buy signal: DO NOT BUY",
       "Sell decision: SELL",
-      "RSI14 is 44.2",
+      "RSI14 is 43.6",
       "MACD is below signal"
     ],
     "disclaimer": "Research recommendation based on delayed/indicative public technical data. It is not a guarantee of return and does not execute trades."
@@ -5119,40 +5119,13 @@
       "time": "2026-12-04T14:30:00.000Z",
       "open": 3153.580078125,
       "high": 3264.159912109375,
-      "low": 3135,
-      "close": 3137.3349609375,
-      "volume": 23708,
+      "low": 3107.340087890625,
+      "close": 3128.239990234375,
+      "volume": 47786,
       "date": "2026-12-04"
     }
   ],
   "hourlyCandles": [
-    {
-      "timestamp": 1764873000,
-      "time": "2025-12-04T18:30:00.000Z",
-      "open": 3325.89990234375,
-      "high": 3342.5,
-      "low": 3320.8798828125,
-      "close": 3320.8798828125,
-      "volume": 0
-    },
-    {
-      "timestamp": 1764876600,
-      "time": "2025-12-04T19:30:00.000Z",
-      "open": 3319.47998046875,
-      "high": 3329.39990234375,
-      "low": 3307.8798828125,
-      "close": 3314.800048828125,
-      "volume": 6296
-    },
-    {
-      "timestamp": 1764880200,
-      "time": "2025-12-04T20:30:00.000Z",
-      "open": 3312.7900390625,
-      "high": 3323.360107421875,
-      "low": 3307.6201171875,
-      "close": 3320.030029296875,
-      "volume": 7938
-    },
     {
       "timestamp": 1764945000,
       "time": "2025-12-05T14:30:00.000Z",
@@ -20818,39 +20791,39 @@
       "time": "2026-12-04T18:30:00.000Z",
       "open": 3172.080078125,
       "high": 3172.10009765625,
-      "low": 3135,
-      "close": 3135.300048828125,
-      "volume": 2734
+      "low": 3119.010009765625,
+      "close": 3119.010009765625,
+      "volume": 3601
     },
     {
-      "timestamp": 1796411236,
-      "time": "2026-12-04T19:07:16.000Z",
-      "open": 3137.3349609375,
-      "high": 3137.3349609375,
-      "low": 3137.3349609375,
-      "close": 3137.3349609375,
+      "timestamp": 1796412600,
+      "time": "2026-12-04T19:30:00.000Z",
+      "open": 3120,
+      "high": 3131.7900390625,
+      "low": 3113.7900390625,
+      "close": 3118.02001953125,
+      "volume": 3912
+    },
+    {
+      "timestamp": 1796416200,
+      "time": "2026-12-04T20:30:00.000Z",
+      "open": 3119.179931640625,
+      "high": 3129.2900390625,
+      "low": 3107.340087890625,
+      "close": 3117,
+      "volume": 9344
+    },
+    {
+      "timestamp": 1796418000,
+      "time": "2026-12-04T21:00:00.000Z",
+      "open": 3128.239990234375,
+      "high": 3128.239990234375,
+      "low": 3128.239990234375,
+      "close": 3128.239990234375,
       "volume": 0
     }
   ],
   "twoHourCandles": [
-    {
-      "timestamp": 1764873000,
-      "time": "2025-12-04T18:30:00.000Z",
-      "open": 3325.89990234375,
-      "high": 3342.5,
-      "low": 3307.8798828125,
-      "close": 3314.800048828125,
-      "volume": 6296
-    },
-    {
-      "timestamp": 1764880200,
-      "time": "2025-12-04T20:30:00.000Z",
-      "open": 3312.7900390625,
-      "high": 3323.360107421875,
-      "low": 3307.6201171875,
-      "close": 3320.030029296875,
-      "volume": 7938
-    },
     {
       "timestamp": 1764945000,
       "time": "2025-12-05T14:30:00.000Z",
@@ -29793,9 +29766,18 @@
       "time": "2026-12-04T18:30:00.000Z",
       "open": 3172.080078125,
       "high": 3172.10009765625,
-      "low": 3135,
-      "close": 3137.3349609375,
-      "volume": 2734
+      "low": 3113.7900390625,
+      "close": 3118.02001953125,
+      "volume": 7513
+    },
+    {
+      "timestamp": 1796416200,
+      "time": "2026-12-04T20:30:00.000Z",
+      "open": 3119.179931640625,
+      "high": 3129.2900390625,
+      "low": 3107.340087890625,
+      "close": 3128.239990234375,
+      "volume": 9344
     }
   ]
 }
