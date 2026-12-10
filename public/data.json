@@ -2,45 +2,46 @@
   "symbol": "CSU.TO",
   "version": "1.8",
   "source": "Public daily technical data plus best-effort delayed/indicative intraday chart data",
-  "updatedAt": "2026-12-10T03:14:12.202Z",
-  "asOf": "2026-12-09",
+  "updatedAt": "2026-12-10T19:48:01.596Z",
+  "asOf": "2026-12-10",
   "dataStatus": {
     "quoteMode": "Intraday delayed/indicative",
     "quoteSource": "Yahoo public 5-minute chart feed",
-    "priceAsOf": "2026-12-09T21:00:00.000Z",
+    "priceAsOf": "2026-12-10T19:40:58.000Z",
     "refreshCadence": "Every 2 hours on weekdays",
     "staleAfterMinutes": 190,
     "hourlyChartAvailable": true
   },
   "indicators": {
-    "price": 3070,
-    "dailyClose": 3070,
-    "sma20": 3187.44501953125,
-    "sma50": 3218.3828125,
-    "sma100": 3092.9512036132815,
-    "sma200": 2873.1546032714846,
-    "rsi14": 41.35775220130691,
-    "macd": -52.812755150204794,
-    "macdSignal": -38.539757817981595,
-    "support20": 2988.050048828125,
+    "price": 2966.5,
+    "dailyClose": 2966.5,
+    "sma20": 3160.926025390625,
+    "sma50": 3219.818212890625,
+    "sma100": 3094.8113037109374,
+    "sma200": 2875.689102783203,
+    "rsi14": 35.66257591694762,
+    "macd": -61.76595334124477,
+    "macdSignal": -43.184996922634234,
+    "support20": 2938.360107421875,
     "resistance20": 3565
   },
   "analysis": {
     "trend": "Mixed / Sideways",
     "trendScore": -1,
     "trendConfidence": "58%",
-    "entryQuality": "Favorable Area",
+    "entryQuality": "Weak / Risky",
     "technicalBuyDecision": "DO NOT BUY",
     "buyDecision": "DO NOT BUY",
     "sellDecision": "SELL",
     "reasons": [
       "Trend: Mixed / Sideways (-1/5)",
-      "Entry quality: Favorable Area",
+      "Entry quality: Weak / Risky",
       "Price is within ~3.5% of 20-day support",
+      "Price is more than ~5% below SMA50",
       "Latest price lane: Intraday delayed/indicative",
       "Technical buy signal: DO NOT BUY",
       "Sell decision: SELL",
-      "RSI14 is 41.4",
+      "RSI14 is 35.7",
       "MACD is below signal"
     ],
     "disclaimer": "Research recommendation based on delayed/indicative public technical data. It is not a guarantee of return and does not execute trades."
@@ -94,16 +95,6 @@
     "avgReturn20d": 6.004730083089933
   },
   "candles": [
-    {
-      "timestamp": 1733754600,
-      "time": "2024-12-09T14:30:00.000Z",
-      "open": 4726.81005859375,
-      "high": 4726.81005859375,
-      "low": 4621.7001953125,
-      "close": 4702.43017578125,
-      "volume": 41100,
-      "date": "2024-12-09"
-    },
     {
       "timestamp": 1733841000,
       "time": "2024-12-10T14:30:00.000Z",
@@ -5121,56 +5112,21 @@
       "high": 3116.81005859375,
       "low": 3050.530029296875,
       "close": 3070,
-      "volume": 39934,
+      "volume": 43800,
       "date": "2026-12-09"
+    },
+    {
+      "timestamp": 1796913000,
+      "time": "2026-12-10T14:30:00.000Z",
+      "open": 3050.010009765625,
+      "high": 3084.919921875,
+      "low": 2938.360107421875,
+      "close": 2966.5,
+      "volume": 27820,
+      "date": "2026-12-10"
     }
   ],
   "hourlyCandles": [
-    {
-      "timestamp": 1765377000,
-      "time": "2025-12-10T14:30:00.000Z",
-      "open": 3337.610107421875,
-      "high": 3343,
-      "low": 3287.780029296875,
-      "close": 3288.25,
-      "volume": 0
-    },
-    {
-      "timestamp": 1765380600,
-      "time": "2025-12-10T15:30:00.000Z",
-      "open": 3285.110107421875,
-      "high": 3289.75,
-      "low": 3260.35009765625,
-      "close": 3266.909912109375,
-      "volume": 4132
-    },
-    {
-      "timestamp": 1765384200,
-      "time": "2025-12-10T16:30:00.000Z",
-      "open": 3268.070068359375,
-      "high": 3276,
-      "low": 3250,
-      "close": 3262.449951171875,
-      "volume": 4306
-    },
-    {
-      "timestamp": 1765387800,
-      "time": "2025-12-10T17:30:00.000Z",
-      "open": 3262.35009765625,
-      "high": 3269.2099609375,
-      "low": 3250,
-      "close": 3264.60009765625,
-      "volume": 6169
-    },
-    {
-      "timestamp": 1765391400,
-      "time": "2025-12-10T18:30:00.000Z",
-      "open": 3267.760009765625,
-      "high": 3267.77001953125,
-      "low": 3250,
-      "close": 3250.5,
-      "volume": 4676
-    },
     {
       "timestamp": 1765395000,
       "time": "2025-12-10T19:30:00.000Z",
@@ -5178,7 +5134,7 @@
       "high": 3295.909912109375,
       "low": 3252,
       "close": 3290,
-      "volume": 7049
+      "volume": 0
     },
     {
       "timestamp": 1765398600,
@@ -20625,49 +20581,76 @@
       "volume": 7865
     },
     {
-      "timestamp": 1796850000,
-      "time": "2026-12-09T21:00:00.000Z",
-      "open": 3070,
-      "high": 3070,
-      "low": 3070,
-      "close": 3070,
+      "timestamp": 1796913000,
+      "time": "2026-12-10T14:30:00.000Z",
+      "open": 3050.010009765625,
+      "high": 3084.919921875,
+      "low": 2957.929931640625,
+      "close": 2966.1298828125,
+      "volume": 7050
+    },
+    {
+      "timestamp": 1796916600,
+      "time": "2026-12-10T15:30:00.000Z",
+      "open": 2961,
+      "high": 2980.10009765625,
+      "low": 2938.360107421875,
+      "close": 2955,
+      "volume": 6403
+    },
+    {
+      "timestamp": 1796920200,
+      "time": "2026-12-10T16:30:00.000Z",
+      "open": 2953.219970703125,
+      "high": 2983.175048828125,
+      "low": 2953.219970703125,
+      "close": 2960,
+      "volume": 3665
+    },
+    {
+      "timestamp": 1796923800,
+      "time": "2026-12-10T17:30:00.000Z",
+      "open": 2959.969970703125,
+      "high": 3000,
+      "low": 2959.969970703125,
+      "close": 2979.14501953125,
+      "volume": 6519
+    },
+    {
+      "timestamp": 1796927400,
+      "time": "2026-12-10T18:30:00.000Z",
+      "open": 2975.570068359375,
+      "high": 2976.264892578125,
+      "low": 2965.77490234375,
+      "close": 2972.89990234375,
+      "volume": 2705
+    },
+    {
+      "timestamp": 1796931000,
+      "time": "2026-12-10T19:30:00.000Z",
+      "open": 2976.5,
+      "high": 2976.5,
+      "low": 2976.110107421875,
+      "close": 2976.110107421875,
+      "volume": 216
+    },
+    {
+      "timestamp": 1796931658,
+      "time": "2026-12-10T19:40:58.000Z",
+      "open": 2966.5,
+      "high": 2966.5,
+      "low": 2966.5,
+      "close": 2966.5,
       "volume": 0
     }
   ],
   "twoHourCandles": [
     {
-      "timestamp": 1765377000,
-      "time": "2025-12-10T14:30:00.000Z",
-      "open": 3337.610107421875,
-      "high": 3343,
-      "low": 3260.35009765625,
-      "close": 3266.909912109375,
-      "volume": 4132
-    },
-    {
-      "timestamp": 1765384200,
-      "time": "2025-12-10T16:30:00.000Z",
-      "open": 3268.070068359375,
-      "high": 3276,
-      "low": 3250,
-      "close": 3264.60009765625,
-      "volume": 10475
-    },
-    {
-      "timestamp": 1765391400,
-      "time": "2025-12-10T18:30:00.000Z",
-      "open": 3267.760009765625,
-      "high": 3295.909912109375,
-      "low": 3250,
-      "close": 3290,
-      "volume": 11725
-    },
-    {
-      "timestamp": 1765398600,
-      "time": "2025-12-10T20:30:00.000Z",
-      "open": 3290.35009765625,
+      "timestamp": 1765395000,
+      "time": "2025-12-10T19:30:00.000Z",
+      "open": 3252,
       "high": 3322.27001953125,
-      "low": 3290.35009765625,
+      "low": 3252,
       "close": 3313.39990234375,
       "volume": 10960
     },
@@ -29479,8 +29462,44 @@
       "open": 3074.1201171875,
       "high": 3089.699951171875,
       "low": 3066.110107421875,
-      "close": 3070,
+      "close": 3068.1201171875,
       "volume": 7865
+    },
+    {
+      "timestamp": 1796913000,
+      "time": "2026-12-10T14:30:00.000Z",
+      "open": 3050.010009765625,
+      "high": 3084.919921875,
+      "low": 2938.360107421875,
+      "close": 2955,
+      "volume": 13453
+    },
+    {
+      "timestamp": 1796920200,
+      "time": "2026-12-10T16:30:00.000Z",
+      "open": 2953.219970703125,
+      "high": 3000,
+      "low": 2953.219970703125,
+      "close": 2979.14501953125,
+      "volume": 10184
+    },
+    {
+      "timestamp": 1796927400,
+      "time": "2026-12-10T18:30:00.000Z",
+      "open": 2975.570068359375,
+      "high": 2976.5,
+      "low": 2965.77490234375,
+      "close": 2976.110107421875,
+      "volume": 2921
+    },
+    {
+      "timestamp": 1796931658,
+      "time": "2026-12-10T19:40:58.000Z",
+      "open": 2966.5,
+      "high": 2966.5,
+      "low": 2966.5,
+      "close": 2966.5,
+      "volume": 0
     }
   ]
 }
