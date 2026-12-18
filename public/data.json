@@ -2,7 +2,7 @@
   "symbol": "CSU.TO",
   "version": "1.8",
   "source": "Public daily technical data plus best-effort delayed/indicative intraday chart data",
-  "updatedAt": "2026-12-18T01:31:08.515Z",
+  "updatedAt": "2026-12-18T08:24:58.682Z",
   "asOf": "2026-12-17",
   "dataStatus": {
     "quoteMode": "Intraday delayed/indicative",
@@ -5122,7 +5122,7 @@
       "high": 2848.090087890625,
       "low": 2750.02001953125,
       "close": 2812.469970703125,
-      "volume": 89564,
+      "volume": 93800,
       "date": "2026-12-17"
     }
   ],
@@ -20569,7 +20569,7 @@
       "high": 2809.074951171875,
       "low": 2750.02001953125,
       "close": 2781.679931640625,
-      "volume": 8991
+      "volume": 11422
     },
     {
       "timestamp": 1797521400,
@@ -20596,7 +20596,7 @@
       "high": 2815.675048828125,
       "low": 2799,
       "close": 2812.35009765625,
-      "volume": 37591
+      "volume": 7037
     },
     {
       "timestamp": 1797532200,
@@ -29454,7 +29454,7 @@
       "high": 2820.52001953125,
       "low": 2750.02001953125,
       "close": 2802.25,
-      "volume": 20981
+      "volume": 23412
     },
     {
       "timestamp": 1797525000,
@@ -29463,7 +29463,7 @@
       "high": 2834.300048828125,
       "low": 2798.7900390625,
       "close": 2812.35009765625,
-      "volume": 43733
+      "volume": 13179
     },
     {
       "timestamp": 1797532200,
